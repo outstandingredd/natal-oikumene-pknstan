@@ -53,7 +53,7 @@ export default function Home() {
           <div className="relative mx-auto w-44 sm:w-56 lg:order-2 lg:w-full lg:max-w-[26rem]">
             <div
               aria-hidden="true"
-              className="absolute -inset-8 rounded-full blur-2xl"
+              className="absolute -inset-8 rounded-full"
               style={{ background: "radial-gradient(circle, rgb(232 185 92 / 0.38), rgb(51 134 184 / 0.18) 55%, transparent 72%)" }}
             />
             <Image

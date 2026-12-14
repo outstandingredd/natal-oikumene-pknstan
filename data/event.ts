@@ -17,8 +17,8 @@ export const event: EventInfo = {
 
   campusName: "PKN STAN",
 
-  date: "7 Februari 2027",
-  time: "15.30 WIB",
+  date: "14 Januari 2027",
+  time: "16.30 WIB",
   location: "Gedung G PKN STAN",
 
   // Draf bagian "Tentang". Tiap string menjadi satu paragraf.
