@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { BookOpen, Download, FileText, Music } from "lucide-react";
 import { ButtonLink } from "@/components/button-link";
 import { Container } from "@/components/container";
-import { liturgyDocumentUrl, liturgySections } from "@/data/liturgi";
+import { liturgyDocumentUrl} from "@/data/liturgi";
 
 export const metadata: Metadata = { title: "Panduan Liturgi" };
 
