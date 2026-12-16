@@ -19,26 +19,6 @@ export default function Page() {
         </p>
       </div>
 
-      <ul className="mt-10 grid gap-5 md:grid-cols-3">
-        {liturgySections.map((section, i) => {
-          const Icon = icons[i % icons.length];
-          return (
-            <li
-              key={i}
-              data-reveal
-              style={{ "--reveal-delay": `${i * 100}ms` } as React.CSSProperties}
-              className="glass glass-hover p-6"
-            >
-              <span className="flex size-12 items-center justify-center rounded-full border border-gold-light/40 bg-gold-light/10 text-gold-light">
-                <Icon className="size-6" aria-hidden="true" />
-              </span>
-              <h2 className="mt-5 font-serif text-xl text-paper">{section.title}</h2>
-              <p className="mt-2 leading-relaxed text-paper/70">{section.description}</p>
-            </li>
-          );
-        })}
-      </ul>
-
       <div data-reveal className="mt-10">
         {liturgyDocumentUrl ? (
           <ButtonLink href={liturgyDocumentUrl} external>
