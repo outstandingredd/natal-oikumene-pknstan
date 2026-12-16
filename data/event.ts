@@ -56,7 +56,7 @@ export const event: EventInfo = {
   registrationUrl: "https://forms.gle/cWsxKrxgnP8wQ9SU6",
 
   contact: {
-    whatsapp: "089505045019",
+    whatsapp: "089505045019 (Frederick)",
     email: "",
     instagram: "@natal.oikumene",
   },
