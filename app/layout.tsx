@@ -21,6 +21,8 @@ const hanken = Hanken_Grotesk({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://natal-oikumenepknstan.vercel.app"),
+  verification: { google: "<meta name="google-site-verification" content="1OlC27_AKx9qqfol9DnAXWHJgx9aMwNMC697MJUlMM8" />" },
   title: {
     default: `${event.fullName} — Lux in Tenebris`,
     template: `%s | ${event.name}`,
