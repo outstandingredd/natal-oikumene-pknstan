@@ -53,10 +53,10 @@ export const event: EventInfo = {
 
   // URL Google Forms resmi. SEMUA tombol "Daftar" memakai link ini (navbar, footer, beranda).
   // Untuk mengganti formulir, cukup ubah di sini.
-  registrationUrl: "https://forms.gle/cWsxKrxgnP8wQ9SU6",
+  registrationUrl: "https://tally.so/r/YjOGzJ",
 
   contact: {
-    whatsapp: "089505045019 (Frederick)",
+    whatsapp: "089505045019",
     email: "",
     instagram: "@natal.oikumene",
   },

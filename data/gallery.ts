@@ -4,7 +4,7 @@
 
 // Link tombol "Lihat Semua Foto". INI MASIH PLACEHOLDER, bukan link final.
 // Ganti dengan link album asli (Google Drive / Google Photos / dll).
-export const GALLERY_URL = "https://drive.google.com/";
+export const GALLERY_URL = "drive.google.com";
 
 export type GalleryPhoto = {
   src?: string; // contoh: "/galeri/foto-1.jpg". Kosong = tampil kotak placeholder.
