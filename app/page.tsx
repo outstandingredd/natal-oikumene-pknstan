@@ -9,6 +9,8 @@ import { GALLERY_URL } from "@/data/gallery";
 import { ButtonLink } from "@/components/button-link";
 import { Container } from "@/components/container";
 import { Gallery } from "@/components/gallery";
+import { PesanKasihVideo } from "@/components/pesan-kasih-video";
+import { pesanKasihText } from "@/data/pesan-kasih";
 import { Timeline } from "@/components/timeline";
 import { HeroGlow, HeroHills, Comet } from "@/components/hero-scene";
 
@@ -209,6 +211,19 @@ export default function Home() {
           </div>
         </Container>
       </section>
+      {/* ───────── PESAN KASIH ───────── */}
+      <div id="pesan-kasih" className="mt-20 scroll-mt-24 text-center sm:mt-28">
+        <div data-reveal>
+          <p className="eyebrow">{pesanKasihText.eyebrow}</p>
+          <h3 className="section-title">{pesanKasihText.title}</h3>
+          <p className="mx-auto mt-4 max-w-[56ch] text-lg leading-relaxed text-paper/75">
+            {pesanKasihText.lead}
+          </p>
+        </div>
+        <div data-reveal className="mt-10">
+          <PesanKasihVideo />
+        </div>
+      </div>
 
       {/* ───────── DAFTAR ───────── */}
       <section aria-labelledby="judul-daftar" className="py-16 sm:py-24">
