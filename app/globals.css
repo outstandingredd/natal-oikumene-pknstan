@@ -31,6 +31,7 @@
    ------------------------------------------------------------ */
 html {
   background: var(--color-night);
+  overflow-x: clip; 
   scroll-padding-top: 5rem; /* supaya judul bagian tidak tertutup navbar saat lompat ke #galeri dsb. */
 }
 
@@ -41,6 +42,7 @@ html {
 }
 
 body {
+  overflow-x: clip;
   background: var(--color-night);
   color: rgb(249 243 238 / 0.88);
   font-family: var(--font-sans);
